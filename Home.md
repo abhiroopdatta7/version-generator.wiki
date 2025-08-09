@@ -1,0 +1,11 @@
+Welcome to the version-generator wiki!
+[Branch-Handling.md](https://github.com/user-attachments/files/21696945/Branch-Handling.md)
+[CI-CD-Integration.md](https://github.com/user-attachments/files/21696946/CI-CD-Integration.md)
+[CLI-Reference.md](https://github.com/user-attachments/files/21696947/CLI-Reference.md)
+[Git-Backends.md](https://github.com/user-attachments/files/21696948/Git-Backends.md)
+[Home.md](https://github.com/user-attachments/files/21696949/Home.md)
+[Installation.md](https://github.com/user-attachments/files/21696950/Installation.md)
+[Output-Formats.md](https://github.com/user-attachments/files/21696951/Output-Formats.md)
+[Quick-Start.md](https://github.com/user-attachments/files/21696952/Quick-Start.md)
+[Usage.md](https://github.com/user-attachments/files/21696953/Usage.md)
+[Versioning-Schemes.md](https://github.com/user-attachments/files/21696954/Versioning-Schemes.md)
