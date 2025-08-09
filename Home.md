@@ -30,14 +30,7 @@ chmod +x version-generator
 
 ### Advanced
 - **[CLI Reference](CLI-Reference)** - Complete command-line options
-- **[Build from Source](Build-from-Source)** - Compilation and development
 - **[CI/CD Integration](CI-CD-Integration)** - Using in automated pipelines
-- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
-
-### Development
-- **[Architecture](Architecture)** - Code structure and design
-- **[Contributing](Contributing)** - How to contribute to the project
-- **[Release Process](Release-Process)** - How releases are created
 
 ## 🎯 Key Features
 
